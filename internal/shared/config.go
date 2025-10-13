@@ -8,7 +8,7 @@ import (
 type Config struct {
 	DatabaseDSN string `env:"DATABASE_DSN,required"`
 	JWTSecret   string `env:"JWT_SECRET,required"`
-	Port        string `env:"PORT" envDefault:"8080"`
+	Port        uint16 `env:"PORT" envDefault:"8080"`
 	LoggerMode  string `env:"LOGGER_MODE" envDefault:"debug"`
 }
 
